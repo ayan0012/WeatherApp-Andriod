@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather App</string>
+    <string name="city_hint">Enter city (e.g. Chittagong)</string>
+    <string name="search">Search</string>
+    <string name="forecast_title">5-day forecast</string>
+    <string name="placeholder_temperature">—</string>
+    <string name="placeholder_location">Search for a city to begin</string>
+</resources>
